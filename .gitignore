@@ -1,0 +1,17 @@
+.env
+node_modules/
+**/node_modules/
+venv/
+.venv/
+.vscode/
+.mcp.json
+.claude-prompt.txt
+*.log
+CLAUDE.md
+__pycache__/
+*.pyc
+.DS_Store
+n8n-mcp/fetch_log.txt
+n8n-mcp/test-output.txt
+n8n-mcp/data/templates.db
+n8n-mcp/n8n-nodes.db
