@@ -15,3 +15,5 @@ n8n-mcp/fetch_log.txt
 n8n-mcp/test-output.txt
 n8n-mcp/data/templates.db
 n8n-mcp/n8n-nodes.db
+n8n-mcp/
+n8n-skills/
